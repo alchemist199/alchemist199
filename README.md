@@ -1,6 +1,6 @@
 ![krisxyz banner](banner.png)
 
-### hi, krisxyz here 👋
+### halo kampang
 
 u deserve to be happy, not tired, not hurt , not stressed,  just happy.
 
