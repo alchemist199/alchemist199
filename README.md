@@ -13,3 +13,9 @@ say hi [@krisxyzzz](https://x.com/krisxyzzz)
 - [Payday Splitter](https://github.com/alchemist199/payday-splitter) - Paycheck router on Reactive Network, splits salary on its own every payday.
 - [Meteor Rush](https://github.com/alchemist199/meteor-rush) - Anime survival shooter on Gno.land, on-chain leaderboard.
 - [Moonshine](https://github.com/alchemist199/moonshine) - Token launcher on a bonding curve for Gno.land.
+
+## What I build
+
+- Web3 quest platforms on Gno.land.
+- Reactive Network contracts that act on chain events.
+- On-chain games with real leaderboards.
