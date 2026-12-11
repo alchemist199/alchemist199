@@ -8,7 +8,7 @@ say hi [@krisxyzzz](https://x.com/krisxyzzz)
 
 ## Projects
 
-- [Proofly](https://github.com/alchemist199/proofly) - Web3 quest platform on Gno.land, creators publish quests with a real reward pool.
+- [PegKeeper](https://github.com/alchemist199/pegkeeper) - Reactive Network contract that defends a stablecoin peg, AI verdict on chain, buyback and burn.
 - [Liquidation Guardian](https://github.com/alchemist199/liquidation-guardian) - Reactive Network contract that tops up lending collateral before liquidation.
 - [Payday Splitter](https://github.com/alchemist199/payday-splitter) - Paycheck router on Reactive Network, splits salary on its own every payday.
 - [Meteor Rush](https://github.com/alchemist199/meteor-rush) - Anime survival shooter on Gno.land, on-chain leaderboard.
